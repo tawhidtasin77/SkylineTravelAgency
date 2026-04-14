@@ -1,0 +1,463 @@
+/* commmon CSS */
+ul li{
+    list-style-type: none;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+}
+body{
+    background-color: rgb(245, 247, 250);
+    font-family: "Roboto", sans-serif;
+}
+button:hover{
+    cursor: pointer;
+}
+/* commmon CSS */
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+}
+
+
+/* hero */
+.hero{
+    background-image: url(photos/cover.png);
+    /* height: 90vh; */
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.overlay{
+    background-color: rgba(0, 0, 0, 0.123);
+    height: 90vh;
+}
+/* hero */
+/* navvvv */
+.nav{
+    display: flex;
+    justify-content: space-between;
+
+}
+.nav ul{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+.nav ul li{
+    font-size: 20px;
+}
+.nav ul li:hover{
+    transform: scale(1.1);
+}
+.nav ul li a:hover{
+    /* font-weight: 400; */
+    color: white;
+}
+/* navvvv */
+/* banner */
+.banner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 200px;
+}
+
+.name{
+    /* font-weight: bold; */
+    font-size: 30px;
+    color: white;
+}
+.components h1{
+    font-weight: bold;
+    font-size: 55px;
+    color: white;
+    margin: 15px 0;
+}
+.components button{
+    font-size: 18px;
+    padding: 10px 20px;
+    border: 1px solid #eb8f1e;
+    /* border-color: ; */
+    background-color: rgba(0, 0, 0, 0);
+    color: #eb8f1e;
+    border-radius: 4px;
+    /* background-color: black; */
+    margin-right: 10px;
+    transition-duration: 0.1s;
+}
+.components button:hover{
+    transform: scale(1.02);
+}
+/* banner */
+
+/* packages */
+.discrip{
+    /* text-align: center; */
+    margin-bottom: 10px;
+}
+.discrip h2{
+    font-size: 40px;
+    line-height: 40px;
+}
+.discrip p{
+    font-size: 25px;
+    margin-top: 15px;
+    padding-right: 300px;
+}
+
+.packegesRoot{
+    margin: 100px 0;
+}
+.packages{
+    display: flex;
+    justify-content: space-between;
+}
+.card{
+    /* border: 2px solid black; */
+    background-color: #a3927d;
+    /* background-color: #c1c1c1; */
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    width: 280px;
+    padding: 10px;
+    border-radius: 8px;
+    color: white;
+    transition-duration: .3s;
+}
+.card:hover{
+    transform: scale(1.02);
+}
+.card span{
+    margin: 15px 0;
+    font-size: 30px;
+}
+.card img{
+    width: 280px;
+    border-radius: 8px;
+}
+
+/* premium */
+.all{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.all h5{
+    font-size: 50px;
+}
+.all p{
+    font-size: 30px;
+    margin: 10px 0;
+}
+.all ul{
+    display: flex;
+    /* justify-content: space-between; */
+    
+
+}
+.all ul li{
+    /* list-style-type: square; */
+    margin: 0 10px;
+    /* font-size: 20px; */
+}
+
+.premiumRoot{
+    margin: 150px 0;
+}
+.premium{
+    background-image: url(photos/premium.png);
+    height: 500px;
+    /* width: 1320px; */
+    background-position: top;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+}
+/* premium */
+
+/* packages */
+
+/* airline */
+.airlinesRoot{
+    margin: 150px 0;
+}
+.airlinesUL ul{
+    /* margin: 60px 0; */
+}
+.airlinesUL li{
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 20px;
+    margin: 30px 0;
+    /* background-color: rgb(247, 245, 245); */
+    line-height: 50px;
+    border-radius: 5px;
+    transition-duration: 0.3s;
+}
+.airlinesUL li:hover{
+    transform: scale(1.02);
+    /* background-color: rgba(0, 0, 0, 0.082); */
+    background-color: rgb(221, 220, 220);
+}
+.airlinesUL{
+    display: flex;
+    justify-content: space-between;
+}
+.airlinesUL li div{
+    display: flex;
+    align-items: center;
+}
+.airlinesUL li img{
+    width: 50px;
+    /* height: 20px; */
+}
+/* airline */
+/* contact */
+.contactSection{
+    padding: 80px 10%;
+    background-color: #f5f7fa;
+    text-align: center;
+}
+.contactSection h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.contactSection p{
+    margin-bottom: 40px;
+    color: #555;
+}
+.contactBox{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    /* flex-wrap: wrap; */
+}
+.contactForm{
+    flex: 1;
+    min-width: 300px;
+}
+.contactForm form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contactForm input,
+.contactForm textarea{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.contactForm button{
+    padding: 12px;
+    background-color: #a3927d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+.contactForm button:hover{
+    background-color: black;
+}
+.contactInfo{
+    flex: 1;
+    min-width: 300px;
+    text-align: left;
+    margin-left: 30px;
+}
+.contactInfo h2{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.contactInfo h3{
+    font-size: 25px;
+}
+.contactInfo p{
+    margin: 10px 0;
+    font-size: 26px;
+}
+.contactInfo i{
+    margin-right: 10px;
+    color: #a3927d;
+}
+/* About Us */
+.aboutUsRoot{
+    margin: 150px 0;
+}
+.componentUs h3{
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+.about{
+    display: flex;
+    justify-content: space-between;
+    align-items: top;
+}
+.aboutLeft h6{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.aboutLeft p{
+    font-size: 20px;
+    padding-right: 40px;
+    margin-bottom: 20px;
+}
+.aboutLeft button{
+    background-color: #eb8f1e;
+    padding: 10px 15px;
+    font-size: 15px;
+    color: white;
+    border-radius: 4px;
+    border: none;
+}
+.aboutRight{
+    /* background-color: red; */
+    background-image: url("photos/aboutUs.png");
+    height: 400px;
+    width: 1000px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 8px;
+}
+/* gallery */
+.galleryRoot{
+    margin: 150px 0;
+}
+.gallery h6{
+    margin-bottom: 50px;
+    text-align: center;
+    font-size: 50px;
+}
+.galleryPics{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.galleryLeft{
+    background-image: url(photos/gallery/Maafushi.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+    width: 600px;
+
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+.galleryLeft a{
+    text-decoration: none;
+    color: white;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.26);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    visibility: hidden;
+}
+.galleryLeft:hover a{
+    visibility: visible;
+}
+.galleryLeft a div{
+    text-align: center;
+    font-size: 50px;
+    color: white;
+}
+.galleryLeft a p{
+    font-size: 25px;
+}
+.galleryRight{
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   gap: 20px;
+}
+.custom{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 190px;
+    width: 335px;
+}
+.custom a{
+    text-decoration: none;
+    color: white;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.26);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    visibility: hidden;
+}
+.custom:hover a{
+    visibility: visible;
+}
+.hobo{
+    transition-duration: 0.2s;
+}
+.hobo:hover{
+    transform: scale(1.02);
+}
+.custom a div{
+    font-size: 30px;
+}
+.rightPic1{
+    background-image: url(photos/gallery/Kuala_Lumpur.jpg);
+}
+.rightPic2{
+    background-image: url(photos/gallery/Kathamandu.jpg);
+}
+.rightPic3{
+    background-image: url(photos/gallery/Canada.jpg);
+}
+.rightPic4{
+    background-image: url(photos/gallery/Bangkok.jpg);
+}
+/* gallery */
+/* footer */
+footer{
+    /* background-color: #a3927d; */
+    background-color: #c1c1c1;
+    display: flex;
+    align-items: center;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: top;
+    margin: 150px 0;
+
+}
+.footer ul li{
+    margin-bottom: 20px;
+}
+/* .footer .logo a{
+    display: flex;
+    align-items: self-start;
+} */
+.office p{
+    width: 250px;
+}
+.footer ul li a:hover{
+    text-decoration: underline;
+    color: rgb(78, 16, 129);
+    /* font-weight: bold; */
+}
+/* footer */
